@@ -9,7 +9,7 @@
   <!-- ================================================================
        HOW TO CUSTOMIZE:
          1. Property name  → search "Westwood Village Apartments" below
-         2. Google Review  → search "GOOGLE_REVIEW_URL" in the <script>
+         2. Google Review  → search "https://your-real-google-review-link-here" in the <script>
          3. Google Form    → search "GOOGLE_FORM_URL"   in the <script>
        ================================================================ -->
   <title>Rate Your Experience</title>
@@ -319,12 +319,12 @@
   /* ================================================================
      STEP 1 — Paste your Google Review link here (shown on 5 stars):
      ================================================================ */
-  var GOOGLE_REVIEW_URL = 'GOOGLE_REVIEW_URL';
+  var GOOGLE_REVIEW_URL = 'https://maps.app.goo.gl/QwDo5SDmR9KzT9u46';
 
   /* ================================================================
      STEP 2 — Paste your Google Form link here (shown on 1–4 stars):
      ================================================================ */
-  var GOOGLE_FORM_URL = 'GOOGLE_FORM_URL';
+  var GOOGLE_FORM_URL = 'https://forms.gle/bATa1nh4FmFd5r4F8';
   /* ================================================================ */
 
   var starsEl     = document.getElementById('stars');
@@ -387,7 +387,7 @@
     if (val === 5) {
       /* 5 stars → send to Google Review immediately */
       setTimeout(function() {
-        window.location.href = GOOGLE_REVIEW_URL;
+        window.location.href = https://your-real-google-review-link-here;
       }, 280);
 
     } else {
